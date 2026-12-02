@@ -40,8 +40,8 @@
     {
       "type": "stack",
       "groups": [
-        { "label": "languages", "items": ["java", "javascript", "typescript", "python", "rust", "lua", "dart", "html", "css"] },
-        { "label": "frameworks", "items": ["react", "next.js", "node.js", "express", "tailwind", "flutter"] },
+        { "label": "languages", "items": ["java", "javascript", "typescript", "python", "rust", "go", "c++", "lua", "dart", "html", "css"] },
+        { "label": "frameworks", "items": [{ "name": "inkan.js", "color": "#c4381f" }, "react", "next.js", "node.js", "express", "tailwind", "flutter"] },
         { "label": "data & build", "items": ["mongodb", "mariadb", "gradle", "maven", "git", "vercel"] },
         { "label": "setup", "items": ["linux", "debian", "raspberry pi", { "name": "intellij idea", "icon": "intellijidea" }, { "name": "vs code", "color": "#2f80ed" }, "termius"] }
       ]
