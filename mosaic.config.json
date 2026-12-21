@@ -191,8 +191,7 @@
       "link": "https://www.tiktok.com/@vxnsin"
     },
     {
-      "type": "footer",
-      "text": "© {year} vensin · this readme rebuilds itself every night · no tracking, just tiles"
+      "type": "footer"
     }
   ]
 }
