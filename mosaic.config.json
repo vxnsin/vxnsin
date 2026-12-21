@@ -1,0 +1,198 @@
+{
+  "since": "2018-01-01",
+  "github": {
+    "user": "vxnsin",
+    "excludeLanguages": [
+      "HTML",
+      "CSS",
+      "Shell",
+      "Makefile",
+      "CMake",
+      "Dockerfile",
+      "Batchfile",
+      "PowerShell"
+    ]
+  },
+  "cards": [
+    {
+      "type": "header",
+      "link": "https://vensin.dev",
+      "title": "~",
+      "wordmark": "vensin.dev",
+      "subtitle": "ヴェンシン",
+      "typewriter": [
+        "full-stack developer",
+        "anime enthusiast",
+        "motorcycle rider",
+        "music lover",
+        "probably watching something right now"
+      ],
+      "chips": [
+        "coding since {since}",
+        "based in germany",
+        "available for freelance"
+      ]
+    },
+    {
+      "type": "button",
+      "id": "nav-home",
+      "label": "vensin.dev",
+      "link": "https://vensin.dev"
+    },
+    {
+      "type": "button",
+      "id": "nav-about",
+      "label": "about",
+      "link": "https://vensin.dev/about"
+    },
+    {
+      "type": "button",
+      "id": "nav-projects",
+      "label": "projects",
+      "link": "https://vensin.dev/projects"
+    },
+    {
+      "type": "button",
+      "id": "nav-anime",
+      "label": "anime",
+      "link": "https://vensin.dev/anime"
+    },
+    {
+      "type": "button",
+      "id": "nav-music",
+      "label": "music",
+      "link": "https://vensin.dev/music"
+    },
+    {
+      "type": "button",
+      "id": "nav-contact",
+      "label": "contact",
+      "link": "https://vensin.dev/contact"
+    },
+    {
+      "type": "fetch",
+      "user": "vensin",
+      "host": "github",
+      "title": "fetch",
+      "rows": [
+        {
+          "label": "coding",
+          "value": "since {since}"
+        },
+        {
+          "label": "based in",
+          "value": "germany"
+        },
+        {
+          "label": "repos",
+          "value": "{github.repos} public"
+        },
+        {
+          "label": "stars",
+          "value": "{github.stars}"
+        },
+        {
+          "label": "this year",
+          "value": "{github.contributions} contributions"
+        },
+        {
+          "label": "streak",
+          "value": "{github.streak} days"
+        },
+        {
+          "label": "last push",
+          "value": "{github.lastPush}"
+        }
+      ]
+    },
+    {
+      "type": "langs"
+    },
+    {
+      "type": "stack",
+      "groups": [
+        {
+          "label": "languages",
+          "items": [
+            "typescript",
+            "javascript",
+            "rust",
+            "java",
+            "python",
+            "go",
+            "c++",
+            "lua"
+          ]
+        },
+        {
+          "label": "frameworks",
+          "items": [
+            "inkan",
+            "next.js",
+            "react",
+            "react native",
+            "node.js",
+            "fastapi",
+            "tauri"
+          ]
+        },
+        {
+          "label": "data",
+          "items": [
+            "sqlite",
+            "redis",
+            "mongodb",
+            "mysql"
+          ]
+        },
+        {
+          "label": "setup",
+          "items": [
+            "arch linux",
+            "hyprland",
+            "docker",
+            "raspberry pi",
+            "git"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "contrib"
+    },
+    {
+      "type": "button",
+      "id": "link-github",
+      "label": "github",
+      "link": "https://github.com/vxnsin"
+    },
+    {
+      "type": "button",
+      "id": "link-discord",
+      "label": "discord",
+      "link": "https://discord.gg/velane"
+    },
+    {
+      "type": "button",
+      "id": "link-instagram",
+      "label": "instagram",
+      "link": "https://www.instagram.com/vxn_sin/"
+    },
+    {
+      "type": "button",
+      "id": "link-steam",
+      "label": "steam",
+      "link": "https://steamcommunity.com/id/Vxnsin"
+    },
+    {
+      "type": "button",
+      "id": "link-tiktok",
+      "label": "tiktok",
+      "link": "https://www.tiktok.com/@vxnsin"
+    },
+    {
+      "type": "footer",
+      "text": "© {year} vensin · this readme rebuilds itself every night · no tracking, just tiles"
+    }
+  ]
+}
