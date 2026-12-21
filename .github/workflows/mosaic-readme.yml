@@ -1,0 +1,19 @@
+name: mosaic-readme
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['mosaic.config.json', '.github/workflows/mosaic-readme.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  mosaic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vxnsin/mosaic-readme@v1
