@@ -6,16 +6,16 @@
 
 <a href="https://vensin.dev"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/nav-home.svg?v=9fec9f32ea" width="134" alt="vensin.dev"></a>&nbsp;<a href="https://vensin.dev/about"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/nav-about.svg?v=02ef981799" width="98" alt="about"></a>&nbsp;<a href="https://vensin.dev/projects"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/nav-projects.svg?v=417219e8e7" width="120" alt="projects"></a>&nbsp;<a href="https://vensin.dev/anime"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/nav-anime.svg?v=00c1898627" width="98" alt="anime"></a>&nbsp;<a href="https://vensin.dev/music"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/nav-music.svg?v=db95c78af0" width="98" alt="music"></a>&nbsp;<a href="https://vensin.dev/contact"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/nav-contact.svg?v=e9e074331e" width="112" alt="contact"></a>
 
-<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/fetch.svg?v=2833996e1f" width="840" alt="vensin@github">
+<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/fetch.svg?v=1bdcc031cc" width="840" alt="vensin@github">
 
-<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/langs.svg?v=f813ce1ea5" width="840" alt="most used languages">
+<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/langs.svg?v=b0ed910600" width="840" alt="most used languages">
 
 <img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/stack.svg?v=1a5bac2425" width="840" alt="tech stack: typescript, javascript, rust, java, python, go, c++, lua, inkan, next.js, react, react native, node.js, fastapi, tauri, sqlite, redis, mongodb, mysql, arch linux, hyprland, docker, raspberry pi, git">
 
-<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/contrib.svg?v=cca28db533" width="840" alt="github contribution graph">
+<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/contrib.svg?v=26e2811f56" width="840" alt="github contribution graph">
 
 <a href="https://github.com/vxnsin"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-github.svg?v=166d9536df" width="105" alt="github"></a>&nbsp;<a href="https://discord.gg/velane"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-discord.svg?v=239a825c02" width="112" alt="discord"></a>&nbsp;<a href="https://www.instagram.com/vxn_sin/"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-instagram.svg?v=234349d684" width="127" alt="instagram"></a>&nbsp;<a href="https://steamcommunity.com/id/Vxnsin"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-steam.svg?v=66e809c734" width="98" alt="steam"></a>&nbsp;<a href="https://www.tiktok.com/@vxnsin"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-tiktok.svg?v=a06cd992d8" width="105" alt="tiktok"></a>
 
-<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/footer.svg?v=e2c8c05bad" width="840" alt="© 2026 vensin · rebuilt 2026-12-21">
+<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/footer.svg?v=d236e5e4c8" width="840" alt="© 2026 vensin · rebuilt 2026-12-22">
 
 </div>
