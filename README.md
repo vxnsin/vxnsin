@@ -12,10 +12,10 @@
 
 <img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/stack.svg?v=1a5bac2425" width="840" alt="tech stack: typescript, javascript, rust, java, python, go, c++, lua, inkan, next.js, react, react native, node.js, fastapi, tauri, sqlite, redis, mongodb, mysql, arch linux, hyprland, docker, raspberry pi, git">
 
-<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/contrib.svg?v=4a40c22d23" width="840" alt="github contribution graph">
+<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/contrib.svg?v=9f5ecb4740" width="840" alt="github contribution graph">
 
 <a href="https://github.com/vxnsin"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-github.svg?v=166d9536df" width="105" alt="github"></a>&nbsp;<a href="https://discord.gg/velane"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-discord.svg?v=239a825c02" width="112" alt="discord"></a>&nbsp;<a href="https://www.instagram.com/vxn_sin/"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-instagram.svg?v=234349d684" width="127" alt="instagram"></a>&nbsp;<a href="https://steamcommunity.com/id/Vxnsin"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-steam.svg?v=66e809c734" width="98" alt="steam"></a>&nbsp;<a href="https://www.tiktok.com/@vxnsin"><img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/link-tiktok.svg?v=a06cd992d8" width="105" alt="tiktok"></a>
 
-<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/footer.svg?v=179f8e10f7" width="840" alt="© 2026 vensin · rebuilt 2026-12-25">
+<img src="https://raw.githubusercontent.com/vxnsin/vxnsin/output/footer.svg?v=8902a6c624" width="840" alt="© 2026 vensin · rebuilt 2026-12-26">
 
 </div>
