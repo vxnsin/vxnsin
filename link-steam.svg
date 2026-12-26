@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="30" viewBox="0 0 98 30" role="img"><style>
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#e8e8e8}
+.d{fill:#4a4a4a}.m{fill:#8a8a8a}.r{fill:#ff2a2a}.p{fill:#ff8c8c}.b{font-weight:700;fill:#fff}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.in{opacity:0;animation:fadeIn .5s ease forwards}
+@keyframes fadeIn{to{opacity:1}}
+@keyframes pop{to{opacity:1}}
+@keyframes noise{0%{opacity:0}10%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}.nz{display:none}}
+</style><rect x="0.5" y="0.5" width="97" height="29" fill="#050505" stroke="#1e1e1e"/><path d="M0.5 7V0.5H7M97.5 23V29.5H91" stroke="#ff2a2a" fill="none"/><text x="14" y="19.5" font-size="12"><tspan class="r">~/</tspan><tspan>steam</tspan><tspan class="d"> ↗</tspan></text></svg>
